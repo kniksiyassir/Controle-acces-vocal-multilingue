@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Vos enregistrements personnels : ne pas les publier
+Dataset/mes_enregistrements/
+
+# Archives : trop grosses pour GitHub (100 Mo au maximum par fichier)
+Dataset/audio_ar.tar*
+Dataset/_audio_ar_extraits/
+*.zip
+
+# Système
+.DS_Store
+Thumbs.db
+.vscode/
